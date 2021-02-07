@@ -20,7 +20,7 @@ Now we need to run our app:
 ```python
 pyglet.app.run()
 ```
-You done! Try your own minecraft! In next tutorial you will change generator variables!
+You done! Try your own minecraft! In [next tutorial](https://github.com/timaaos/Craft.py/wiki/Changing-generator) you will change generator variables!
 
 Full code:
 ```python
