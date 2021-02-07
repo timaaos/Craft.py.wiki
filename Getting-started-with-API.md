@@ -1,0 +1,32 @@
+In this tutorial you will make default Craft.py file!
+Lets start from importing:
+```python
+import api as mc
+import pyglet
+```
+Now we need to create object of our window:
+```python
+window = mc.Window(width=800, height=600, caption='CraftPy', resizable=True)
+```
+To change window name, you need to change caption, for example:
+```
+caption='MY FIRST MINECRAFT'
+```
+Now we need to setup object:
+```python
+mc.setup()
+```
+Now we need to run our app:
+```python
+pyglet.app.run()
+```
+You done! Try your own minecraft!
+
+Full code:
+```python
+import api as mc
+import pyglet
+window = mc.Window(width=800, height=600, caption='CraftPy', resizable=True)
+mc.setup()
+pyglet.app.run()
+```
