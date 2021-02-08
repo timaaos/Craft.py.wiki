@@ -30,6 +30,6 @@ model.STONE_BLOCK = mc.STONE
 ```
 This variable(STONE_BLOCK) changing stone block in generator settings
 ```python
-model.BEDROCK_BLOCK = api.BEDROCK
+model.BEDROCK_BLOCK = mc.BEDROCK
 ```
 This variable(BEDROCK_BLOCK) changing bedrock block in generator settings
