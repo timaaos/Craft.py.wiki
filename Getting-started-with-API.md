@@ -1,6 +1,6 @@
 In this tutorial you will make default Craft.py file!
 Lets start from creating [texture.png](https://github.com/timaaos/Craft.py/blob/master/texture.png) and [icon.png](https://github.com/timaaos/Craft.py/blob/master/icon.png) files in our mod directory
-Lets start from importing:
+We need import packages that we need:
 ```python
 import api as mc
 import pyglet
