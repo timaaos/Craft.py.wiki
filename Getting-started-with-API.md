@@ -1,5 +1,5 @@
 In this tutorial you will make default Craft.py file!
-Lets start from creating [texture.png](https://github.com/timaaos/Craft.py/blob/master/texture.png), [icon.png](https://github.com/timaaos/Craft.py/blob/master/icon.png), [break.mp3](https://github.com/timaaos/Craft.py/blob/master/break.mp3),[place.mp3](https://github.com/timaaos/Craft.py/blob/master/place.mp3) files in our mod directory
+Lets start from creating [texture.png](https://github.com/timaaos/Craft.py/blob/master/texture.png), [icon.png](https://github.com/timaaos/Craft.py/blob/master/icon.png), [break.mp3](https://github.com/timaaos/Craft.py/blob/master/break.mp3),[place.mp3](https://github.com/timaaos/Craft.py/blob/master/place.mp3) files in our mod directory  
 We need import packages that we need:
 ```python
 import api as mc
