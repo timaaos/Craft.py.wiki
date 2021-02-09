@@ -12,4 +12,4 @@ window.addToInventory(WILBER_BLOCK,"Wilber",5)
 You need add block to inventory before ```mc.setup()```  
 "Wilber" is name of block in inventory  
 5 is default quantity of block
-![](https://github.com/timaaos/Craft.py/blob/master/screenshot/img.png)
+![](https://github.com/timaaos/Craft.py/blob/master/screenshots/img.png)
