@@ -1,8 +1,19 @@
 In this tutorial you will make default Craft.py file!
+Lets start from creating [texture.png](https://github.com/timaaos/Craft.py/blob/master/texture.png) and [icon.png](https://github.com/timaaos/Craft.py/blob/master/icon.png) files in our mod directory
 Lets start from importing:
 ```python
 import api as mc
 import pyglet
+import sys,os
+```
+Now we need to get our textures:
+```python
+pathname = os.path.dirname(sys.argv[0])
+texture = pathname + "\texture.png"
+```
+And we need to set our texture path:
+```python
+mc.TEXTURE_PATH = texture
 ```
 Now we need to create object of our window:
 ```python
@@ -38,6 +49,10 @@ Full code:
 ```python
 import api as mc
 import pyglet
+import sys,os
+pathname = os.path.dirname(sys.argv[0])
+texture = pathname + "\modtexture.png"
+mc.TEXTURE_PATH = texture
 window = mc.Window(width=800, height=600, caption='CraftPy', resizable=True)
 model = mc.Model()
 model._initialize()
