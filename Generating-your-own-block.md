@@ -13,7 +13,7 @@ Now we checking all pixels:
 for noisearr in noise:
    for noisenum in noisearr:
       if(noisenum>0.2):
-          pos = (noise.index(noisearr)-model.WORLDSIZE/2, noisenum*15, noisearr.index(noisenum)-model.WORLDSIZE/2)
+          pos = (noise.index(noisearr)-model.WORLDSIZE/2, math.floor(noisenum*15), noisearr.index(noisenum)-model.WORLDSIZE/2)
           model.add_block(pos,WILBER_BLOCK)
 ```
 ```if(noisenum>0.2)``` checking is noisenum bigger than threshold(```0.2```)  
