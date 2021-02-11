@@ -14,7 +14,8 @@ for noisearr in noise:
    for noisenum in noisearr:
       if(noisenum>0.2):
           pos = (noise.index(noisearr)-model.WORLDSIZE/2, math.floor(noisenum*15), noisearr.index(noisenum)-model.WORLDSIZE/2)
-          model.add_block(pos,WILBER_BLOCK)
+          if (not model.world.__contains__(pos)):
+            model.add_block(pos,WILBER_BLOCK)
 ```
 ```if(noisenum>0.2)``` checking is noisenum bigger than threshold(```0.2```)  
 ```noisenum*15``` calculates y position of block  
