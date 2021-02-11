@@ -19,4 +19,5 @@ for noisearr in noise:
 ```
 ```if(noisenum>0.2)``` checking is noisenum bigger than threshold(```0.2```)  
 ```noisenum*15``` calculates y position of block  
-```WILBER_BLOCK``` is block
+```WILBER_BLOCK``` is block  
+![](https://github.com/timaaos/Craft.py/blob/master/screenshots/img.png)  
